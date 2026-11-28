@@ -16,7 +16,8 @@ My research background includes mathematical modelling, numerical analysis and c
   Compared three rankings on IBM synthetic transactions using MySQL, Python and Power BI, freezing the rankings before accessing the test labels. On 9–10 September 2022, at 500 reviews per ranking per day, the decision tree caught 53 of 956 transactions labelled as laundering. Amount alone caught 7 and the weighted history rule caught 1. [Technical repository](https://github.com/Alex-Karam/aml-transaction-review)
 
 - **[KYC Review and Capacity Planning](https://alex-karam.github.io/projects/kyc-review-capacity-planning/index.html)**  
-  Built a MySQL follow-up queue for fictional customer files and used Python to forecast onboarding and simulate staffing. Adding one analyst during a five-day surge raised simulated on-time completion from 83.0% to 100%. The two-page Power BI report shows the queue and staffing results. [Technical repository](https://github.com/Alex-Karam/kyc-review-capacity-planning)
+  Built a MySQL follow-up queue for fictional customer files and used Python to forecast onboarding and simulate staffing. Adding one analyst during a five-day surge raised simulated on-time completion from 83.0% to 100%. The two-page Power BI report shows the queue and staffing results. [Technical repository](https://github.com/Alex-Karam/kyc-review-capacity-planning)  
+  [Follow-up — Customer Risk Model Change and EDD Capacity](https://alex-karam.github.io/projects/kyc-review-capacity-planning/index.html#edd-follow-up)
 
 - **[Small Business Sales and Order Analytics](https://alex-karam.github.io/projects/small-business-sales-and-order-analytics/index.html)**  
   Turning operational spreadsheets into a validated MySQL model and a completed four-page Power BI report. Published case study using approved real aggregate business results. [Technical repository](https://github.com/Alex-Karam/small-business-sales-and-order-analytics)
