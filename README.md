@@ -7,7 +7,7 @@ My research background includes mathematical modelling, numerical analysis and c
 ## Data analytics projects
 
 - **[Merchant Payments Reconciliation](https://alex-karam.github.io/projects/merchant-payments-reconciliation/index.html)**  
-  Reconciled synthetic EUR ledger, processor and bank records in MySQL. At the 30 June cutoff, €159.00 of €422.00 had posted. All three payouts matched bank postings by 2 July, with four ledger and processor exceptions still open. All 42 dbt tests passed, and the two-page Power BI report shows both cutoffs. [Technical repository](https://github.com/Alex-Karam/merchant-payments-reconciliation)
+  Reconciled synthetic EUR ledger, processor and bank records in MySQL. At the 30 June cutoff, €159.00 of €422.00 had posted. All three payouts matched bank postings by 2 July, with four ledger and processor exceptions still open. All 42 dbt tests passed. The two-page Power BI report and the [Tableau dashboard](https://alex-karam.github.io/projects/merchant-payments-reconciliation/index.html#tableau) show both cutoffs. [Technical repository](https://github.com/Alex-Karam/merchant-payments-reconciliation)
 
 - **[Early Mortgage Payoff in Fixed-Rate FHA Loans](https://alex-karam.github.io/projects/early-mortgage-payoff-fha/index.html)**  
   Compared six-month payoff forecasts for fixed-rate FHA purchase loans in Ginnie Mae II pools using MySQL, Python and Power BI. Across 669,879 loan-cohort forecasts, the rate-gap model had a 0.58% lower Brier score than the note-rate model. Most validation rows involved loan IDs seen in training. [Technical repository](https://github.com/Alex-Karam/early-mortgage-payoff-fha)
