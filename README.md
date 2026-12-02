@@ -31,6 +31,9 @@ My research background includes mathematical modelling, numerical analysis and c
 - **[QQQ Options Backtest Reconciliation and Risk Analysis](https://alex-karam.github.io/projects/qqq-options-backtest-reconciliation/index.html)**  
   Reconciled fees and net P&L for 415 simulated QQQ options trades and tied 830 orders to gross leg cash flows in MySQL. Cross-checked monthly totals in Python and recorded seven open settlement exceptions. The three-page Power BI report covers returns, drawdown and fill-cost sensitivity over a 100-month historical window. [Technical repository](https://github.com/Alex-Karam/qqq-options-backtest-reconciliation)
 
+- **[Bitcoin Mining Difficulty and the Break-Even Electricity Price](https://alex-karam.github.io/projects/bitcoin-mining-difficulty-power-costs/index.html)**  
+  Compared five Bitcoin mainnet difficulty forecasting models in Python. Across 291 midpoint forecasts, the rolling history blend reduced mean absolute error from 2.369 to 2.340 percentage points versus the pace benchmark. The interactive report also shows an electricity-only break-even scenario for an Antminer S21. [Technical repository](https://github.com/Alex-Karam/bitcoin-mining-difficulty-power-costs) · [Interactive report](https://alex-karam.github.io/bitcoin-mining-difficulty-power-costs/#forecast)
+
 - **[Customer Activation and Feature Adoption](https://alex-karam.github.io/projects/customer-activation/index.html)**  
   Funnels, conversion windows, cohorts and repeat activity using MySQL and Power BI. Completed analysis with a published case study and three-page Power BI report available as a PDF. Uses 365 Data Science student observations under an explicitly hypothetical financial-services interpretation. [Technical repository](https://github.com/Alex-Karam/customer-activation-sql-power-bi)
 
