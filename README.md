@@ -34,6 +34,9 @@ My research background includes mathematical modelling, numerical analysis and c
 - **[Bitcoin Mining Difficulty and the Break-Even Electricity Price](https://alex-karam.github.io/projects/bitcoin-mining-difficulty-power-costs/index.html)**  
   Compared five Bitcoin mainnet difficulty forecasting models in Python. Across 291 midpoint forecasts, the rolling history blend reduced mean absolute error from 2.369 to 2.340 percentage points versus the pace benchmark. The interactive report also shows an electricity-only break-even scenario for an Antminer S21. [Technical repository](https://github.com/Alex-Karam/bitcoin-mining-difficulty-power-costs) · [Interactive report](https://alex-karam.github.io/bitcoin-mining-difficulty-power-costs/#forecast)
 
+- **[Renewable Generation and Capture Prices](https://alex-karam.github.io/projects/renewable-generation-capture-prices/index.html)**  
+  In April 2026, Austria’s solar generation captured €14.63/MWh against a day-ahead market average of €86.65/MWh. The 11.91% of delivery intervals with negative prices accounted for 41.69% of solar output. Solar capture was below the market average in all 11 months studied. The independent Python analysis compares wind and solar generation in Estonia, Austria and Greece. [Technical repository](https://github.com/Alex-Karam/renewable-generation-capture-prices)
+
 - **[Customer Activation and Feature Adoption](https://alex-karam.github.io/projects/customer-activation/index.html)**  
   Funnels, conversion windows, cohorts and repeat activity using MySQL and Power BI. Completed analysis with a published case study and three-page Power BI report available as a PDF. Uses 365 Data Science student observations under an explicitly hypothetical financial-services interpretation. [Technical repository](https://github.com/Alex-Karam/customer-activation-sql-power-bi)
 
